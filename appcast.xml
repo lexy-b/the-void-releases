@@ -3,6 +3,21 @@
     <channel>
         <title>Prio</title>
         <item>
+            <title>3.4.0</title>
+            <pubDate>Thu, 19 Nov 2026 13:18:32 -0800</pubDate>
+            <sparkle:version>83</sparkle:version>
+            <sparkle:shortVersionString>3.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.4.0/The-Void-3.4.0.dmg" length="58214927" type="application/octet-stream" sparkle:edSignature="sPIkLiwRjptwfspiytmY8AI47Va89k4kkvlSOaNejbYBLmiS8qYNy8m5aFbLrFsQLPFpg+X537hOgSRpM3ouBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.4.0/Prio83-82.delta" sparkle:deltaFrom="82" length="3021762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5DWgspND7BTV/RpebJJD1Zk+aLSrVI0Yd9vhKfI8Ip3tWT7amP/1YuWdLB3+rFl/n4kZ7ryX73I09y6R1ZL7Aw=="/>
+                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.4.0/Prio83-81.delta" sparkle:deltaFrom="81" length="4355242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cf6FWL51d+JPftDDXVBY4xQRzD1hyXI2IhavoPU2SgYrmjx2YO/93grWy7e7eRHk++NQ/ImV0OerOh7BLoPyCQ=="/>
+                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.4.0/Prio83-80.delta" sparkle:deltaFrom="80" length="4521618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P7rRJZGHd3cmWWuvbxjLbc9gdqd6CfpLlAfw8Pbq97ghF4GaWQkgYkdmbhgRsjmyuZrG6ciBNB0yujmlovYfAQ=="/>
+                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.4.0/Prio83-79.delta" sparkle:deltaFrom="79" length="5703850" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wremoOFd1PIEmn59wIVV5nAeMV7LnaRvhQVdV/+krKJYlvl5Tfvfzf4cmeq92mBno9u2FGmSOsXxDG1kvRgfAw=="/>
+                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.4.0/Prio83-78.delta" sparkle:deltaFrom="78" length="6882766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0Ac+imBfqTwDYjG+0ecREuzAPaZwsEZX1SY9LnYazbD3HNJoDcuBEDKNr0QL9UlqwmrBBq1Lblkr9BVWqtv3CA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>3.3.0</title>
             <pubDate>Tue, 10 Nov 2026 18:02:03 -0800</pubDate>
             <sparkle:version>82</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.1/Prio81-78.delta" sparkle:deltaFrom="78" length="5780358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nnuNXgcXeNYQpbyDmAk+UD8z+xSW2TIP3s+YcIM+eBITZLvcWZ1kFE5U8k3XApFY7HLGCV9D8DL99cCY6yAgCw=="/>
                 <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.1/Prio81-77.delta" sparkle:deltaFrom="77" length="6781106" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MeMwtx+x4ablsaRy/TJiVcUuR3gJpYmal1CsJwS0/ZZxZLKUnhDDSiEl3NGTLsofLD6rwPVNywb+pGrk/b8oBw=="/>
                 <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.1/Prio81-76.delta" sparkle:deltaFrom="76" length="7405982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5XprJwW8jk23qb7J0Czkt9gcZRGXs0heaids6Bp9SevVchboTeaCLrUR56IfD3KDGZccB5uB+6smQhjcv2hCCw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>3.2.0</title>
-            <pubDate>Tue, 27 Oct 2026 15:29:22 -0700</pubDate>
-            <sparkle:version>80</sparkle:version>
-            <sparkle:shortVersionString>3.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.0/The-Void-3.2.0.dmg" length="57599940" type="application/octet-stream" sparkle:edSignature="oVlCQ5QvHjeHFYCUV35+NHPwpY47+Ca906KlybsbUeFCb0lEAbYTIjAA4YtHFqdu/kYlHUoajH70IjS/AibbCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.0/Prio80-79.delta" sparkle:deltaFrom="79" length="3978450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XJqn5chPTGwjMUqWnQlDD+CU5U9XpqE2bXoR1KEEE7+3dwEqG+O5kA2/V+Tpye3/U7QLHKBayVX17pqP6xwOAw=="/>
-                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.0/Prio80-78.delta" sparkle:deltaFrom="78" length="5623650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="f7LFCDdmhL5TN+AYQzZMDX6uWr0oX8gg0mwEX71+gSkhw5Pfs8kE8RJSBrvy2BOuo+mxwb7o3yWalI6xMj/PAg=="/>
-                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.0/Prio80-77.delta" sparkle:deltaFrom="77" length="6649386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4afF6z/YDH0YEvBQA0tvIoyg53HBeN3+s+0/y4geRbEi+bLsc/0jPbYV0JnA9aWf6mlyboqhZMcFib0NNnvbDQ=="/>
-                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.0/Prio80-76.delta" sparkle:deltaFrom="76" length="7293114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TdHriVFiL2AeA1Jzx2ZehOBiW7VFNSOsLy6Fh6Tp8iw1c4XzS2Bg/00mucd8NJuJVa/7xLHNP0TX2yzQg4HDAQ=="/>
-                <enclosure url="https://github.com/lexy-b/the-void-releases/releases/download/v3.2.0/Prio80-75.delta" sparkle:deltaFrom="75" length="7327062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9Tqgb5ySPs3a6tbLc/3APpZfZL9Le262CrF6CQ4q1853pmKp/kc8rWOImeCZ4Z4+i75wUnGNg9iU56ZjSAMFBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
